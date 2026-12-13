@@ -410,7 +410,7 @@
       : `*Entrega:* Retiro en tienda`;
 
     return [
-      "*NUEVO PEDIDO — Más que Pastelitos* 🥟",
+      "*NUEVO PEDIDO — Más que Pastelitos*",
       `*Pedido:* ${currentOrderId || (currentOrderId = orderId())}`,
       `*Fecha:* ${nowDate}, ${nowTime}`,
       "",
@@ -429,7 +429,7 @@
       `*TOTAL ESTIMADO:* ${moneyAuto(subtotal)}`,
       notes ? `\n*Notas:* ${notes}` : "",
       "",
-      "¡Gracias! Quedo atento(a) a la confirmación. ❤️"
+      "¡Gracias! Quedo atento(a) a la confirmación."
     ].filter(Boolean).join("\n");
   }
 

@@ -41,7 +41,7 @@ Elige combos o extras → Ajusta cantidades → Abre "Mi pedido"
 3. Al pulsar **Enviar pedido por WhatsApp**, se abre `wa.me/18295983387` con un mensaje como este:
 
 ```text
-*NUEVO PEDIDO — Más que Pastelitos* 🥟
+*NUEVO PEDIDO — Más que Pastelitos*
 *Pedido:* MP-261213-4821
 *Nombre:* María Pérez
 *Teléfono:* 809-555-1234
