@@ -523,7 +523,7 @@ svg { display: block; }
   stroke-linecap: round; stroke-linejoin: round;
 }
 .trust-item strong { display: block; font-size: 14.5px; }
-.trust-item span { display: block; font-size: 12.5px; color: var(--gris); margin-top: 2px; }
+.trust-item > div span { display: block; font-size: 12.5px; color: var(--gris); margin-top: 2px; }
 
 /* ------------------------- SECCIONES ------------------------- */
 .section { padding: 88px 0; }
